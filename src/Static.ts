@@ -4,4 +4,21 @@
 3. Добавьте публичный статический метод `PI`, возвращающий значение `Math.PI`
 4. Добавьте публичный статический метод `ceil`, возвращающий число округленное в большую сторону
  */
-export default class TestClass {}
+export default class TestClass {
+    // 1. Публичное поле (экземпляра класса)
+    counter: number = 0;
+
+    // 2. Публичное статическое поле (принадлежит самому классу)
+    static counterStatic: number = 0;
+
+    // 3. Публичный статический метод PI
+    static PI(): number {
+        return Math.PI;
+    }
+
+    // 4. Публичный статический метод ceil
+    // Добавлен параметр value: number, так как методу нужно передать число для округления
+    static ceil(value: number): number {
+        return Math.ceil(value);
+    }
+}
